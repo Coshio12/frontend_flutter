@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "178304960475",
+    "project_id": "aldeas-ipif",
+    "storage_bucket": "aldeas-ipif.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178304960475:android:f94cd2882e7b9d22eb49fe",
+        "android_client_info": {
+          "package_name": "com.example.frontend_flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "178304960475-slocng8g3jh6vftkrh5fhg50vot2uhr6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu_f86cO4AbNKB9_xFm0vxEqWEOJfPqAE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "178304960475-slocng8g3jh6vftkrh5fhg50vot2uhr6.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "178304960475-7c8357roikpgql31gfdc1uc7p8qajha4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.frontendFlutter"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
